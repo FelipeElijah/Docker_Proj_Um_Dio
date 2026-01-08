@@ -12,3 +12,4 @@ RUN apt-get update && apt-get install -y \
 EXPOSE 80
 
 CMD ["apache2ctl","-D","FOREGROUND"]
+
